@@ -29,7 +29,7 @@ ln -s /chemin/vers/heig-vd-slides/1.0.0 \
   ~/.local/share/typst/packages/local/heig-vd-slides/1.0.0
 ```
 
-(Inutile si le dépôt [typst-templates](https://github.com/a-mango/typst-templates)
+(Inutile si le dépôt [typst-templates](https://github.com/aubrax/typst-templates)
 entier est déjà lié comme espace `@local`.)
 
 Chaque nouveau deck se crée alors avec :

@@ -30,7 +30,7 @@ ln -s /path/to/hes-so-slides/1.0.0 \
 ```
 
 (Not needed if the whole
-[typst-templates](https://github.com/a-mango/typst-templates) repository is
+[typst-templates](https://github.com/aubrax/typst-templates) repository is
 already linked as the `@local` namespace.)
 
 Every new deck is then created with:
