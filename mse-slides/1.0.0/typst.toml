@@ -6,7 +6,7 @@ entrypoint = "theme/lib.typ"
 authors = ["Aubry Mangold <aubry.mangold@master.hes-so.ch>"]
 license = "MIT-0"
 description = "Presentation template for HES-SO MSE courses (Touying-based)"
-repository = "https://github.com/a-mango/typst-templates"
+repository = "https://github.com/aubrax/typst-templates"
 keywords = ["presentation", "slides", "touying", "mse", "hes-so", "master"]
 categories = ["presentation"]
 # Build artefacts and the demo PDF do not belong in a published package.

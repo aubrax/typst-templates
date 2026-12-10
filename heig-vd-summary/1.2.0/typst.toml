@@ -6,7 +6,7 @@ entrypoint = "lib.typ"
 authors = ["Aubry Mangold <aubry.mangold@heig-vd.ch>"]
 license = "MIT-0"
 description = "Lesson summary template for HEIG-VD courses"
-repository = "https://github.com/a-mango/typst-templates"
+repository = "https://github.com/aubrax/typst-templates"
 keywords = ["summary", "heig-vd", "hes-so"]
 categories = ["paper"]
 # Build artifacts do not belong in a published package.
